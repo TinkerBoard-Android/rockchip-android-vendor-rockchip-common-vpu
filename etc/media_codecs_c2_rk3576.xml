@@ -25,7 +25,7 @@
             <Limit name="block-size" value="16x16" />
             <Limit name="block-count" range="1-129600" /> <!-- max 7680x4320 -->
             <Limit name="blocks-per-second" range="1-4000000" />
-            <Limit name="frame-rate" range="1-60" />
+            <Limit name="frame-rate" range="1-300" />
             <Limit name="bitrate" range="1-20000000" />
             <Feature name="adaptive-playback" />
             <Feature name="can-swap-width-height" />
@@ -71,7 +71,7 @@
             <Feature name="adaptive-playback" />
             <Feature name="can-swap-width-height" />
             <Limit name="concurrent-instances" max="32" />
-            <Limit name="performance-point-3840x2160" value="120" />
+            <Limit name="performance-point-3840x2160" value="60" />
         </MediaCodec>
     </Decoders>
 
