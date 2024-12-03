@@ -38,7 +38,6 @@ else
 endif
 
 ifeq ($(BOARD_ENABLE_AIPQ_PROJECTOR_PRODUCT),true)
-$(shell cp vendor/rockchip/common/vpu/lib/libsculptor/arm/librockit.so vendor/rockchip/common/vpu/lib/librockit/arm/librockit.so )
     PRODUCT_PACKAGES += \
         libsculptor
 endif

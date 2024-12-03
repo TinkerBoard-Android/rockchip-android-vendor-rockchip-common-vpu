@@ -1,6 +1,6 @@
 cc_prebuilt_library {
     name: "libsculptor",
-    compile_multilib: "both",
+    compile_multilib: "32",
     multilib: {
         lib64: {
             srcs: ["arm64/libsculptor.so"],
@@ -13,5 +13,5 @@ cc_prebuilt_library {
         none: true,
     },
     check_elf_files: false,
-    vendor_available: true,
+    vendor: true,
 }
