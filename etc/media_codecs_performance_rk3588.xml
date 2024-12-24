@@ -55,7 +55,7 @@
         </MediaCodec>
         <MediaCodec name="c2.rk.hevc.encoder" type="video/hevc" update="true">
             <Limit name="measured-frame-rate-320x240" range="330-430" />
-            <Limit name="measured-frame-rate-720x480" range="283-295" />
+            <Limit name="measured-frame-rate-720x480" range="100-120" />
             <Limit name="measured-frame-rate-1280x720" range="164-164" />
             <Limit name="measured-frame-rate-1920x1080" range="83-83" />
             <Limit name="measured-frame-rate-3840x2160" range="20-50" />
@@ -112,7 +112,7 @@
         <MediaCodec name="c2.rk.avc.decoder" type="video/avc" update="true">
             <Limit name="measured-frame-rate-320x240" range="600-650" />
             <Limit name="measured-frame-rate-720x480" range="550-640" />
-            <Limit name="measured-frame-rate-1280x720" range="270-280" />
+            <Limit name="measured-frame-rate-1280x720" range="600-700" />
             <Limit name="measured-frame-rate-1920x1080" range="450-460" />
             <Limit name="measured-frame-rate-3840x2160" range="30-30" />
         </MediaCodec>
