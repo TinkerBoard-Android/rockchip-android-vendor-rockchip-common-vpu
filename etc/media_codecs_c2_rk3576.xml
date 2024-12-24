@@ -86,6 +86,7 @@
             <Limit name="bitrate" range="1-20000000" />
             <Feature name="can-swap-width-height" />
             <Feature name="qp-bounds" />
+            <Feature name="vq-minimum-quality" />
             <Limit name="concurrent-instances" max="32" />
             <Limit name="performance-point-3840x2160" value="60" />
         </MediaCodec>
@@ -99,6 +100,7 @@
             <Limit name="bitrate" range="1-20000000" />
             <Feature name="can-swap-width-height" />
             <Feature name="qp-bounds" />
+            <Feature name="vq-minimum-quality" />
             <Limit name="concurrent-instances" max="32" />
             <Limit name="performance-point-3840x2160" value="25" />
         </MediaCodec>

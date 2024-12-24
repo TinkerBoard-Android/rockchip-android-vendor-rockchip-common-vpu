@@ -90,6 +90,8 @@
             <Limit name="block-count" range="1-3600" /> <!-- max 1920x1080 -->
             <Limit name="blocks-per-second" range="1-489600" />
             <Limit name="bitrate" range="1-10000000" />
+            <Feature name="qp-bounds" />
+            <Feature name="vq-minimum-quality" />
             <Limit name="concurrent-instances" max="16" />
             <Limit name="performance-point-1280x720" value="30" />
         </MediaCodec>
@@ -101,8 +103,8 @@
             <Limit name="block-count" range="1-8160" /> <!-- max 1920x1080 -->
             <Limit name="blocks-per-second" range="1-489600" />
             <Limit name="bitrate" range="1-10000000" />
-            <Feature name="can-swap-width-height" />
             <Feature name="qp-bounds" />
+            <Feature name="vq-minimum-quality" />
             <Limit name="concurrent-instances" max="32" />
             <Limit name="performance-point-1920x1088" value="30" />
         </MediaCodec>
