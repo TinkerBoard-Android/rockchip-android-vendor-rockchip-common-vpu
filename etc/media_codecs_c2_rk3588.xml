@@ -164,18 +164,5 @@
             <Limit name="concurrent-instances" max="32" />
             <Limit name="performance-point-3840x2160" value="50" />
         </MediaCodec>
-        <MediaCodec name="c2.rk.vp8.encoder" type="video/x-vnd.on2.vp8">
-            <Alias name="OMX.rk.video_encoder.vp8" />
-            <Limit name="size" min="176x144" max="1920x1088" />
-            <Limit name="alignment" value="2x2" />
-            <Limit name="block-size" value="16x16" />
-            <Limit name="block-count" range="1-129600" /> <!-- max 1920x1088 -->
-            <Limit name="blocks-per-second" range="1-4000000" />
-            <Limit name="bitrate" range="1-40000000" />
-            <Feature name="can-swap-width-height" />
-            <Feature name="qp-bounds" />
-            <Feature name="vq-minimum-quality" />
-            <Limit name="performance-point-1920x1088" value="60" />
-        </MediaCodec>
     </Encoders>
 </Included>
