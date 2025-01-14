@@ -48,16 +48,16 @@
         </MediaCodec>
         <!-- Hardware Video Encoders-->
         <MediaCodec name="c2.rk.avc.encoder" type="video/avc" update="true">
-            <Limit name="measured-frame-rate-320x240" range="440-460" />
-            <Limit name="measured-frame-rate-720x480" range="149-150" />
+            <Limit name="measured-frame-rate-320x240" range="1050-1150" />
+            <Limit name="measured-frame-rate-720x480" range="500-600" />
             <Limit name="measured-frame-rate-1280x720" range="250-280" />
             <Limit name="measured-frame-rate-1920x1080" range="160-170" />
         </MediaCodec>
         <MediaCodec name="c2.rk.hevc.encoder" type="video/hevc" update="true">
-            <Limit name="measured-frame-rate-320x240" range="330-430" />
-            <Limit name="measured-frame-rate-720x480" range="100-120" />
+            <Limit name="measured-frame-rate-320x240" range="1000-1150" />
+            <Limit name="measured-frame-rate-720x480" range="530-580" />
             <Limit name="measured-frame-rate-1280x720" range="164-164" />
-            <Limit name="measured-frame-rate-1920x1080" range="83-83" />
+            <Limit name="measured-frame-rate-1920x1080" range="185-190" />
             <Limit name="measured-frame-rate-3840x2160" range="20-50" />
         </MediaCodec>
     </Encoders>
@@ -123,11 +123,11 @@
             <Limit name="measured-frame-rate-1920x1080" range="77-77" />
         </MediaCodec>
         <MediaCodec name="c2.rk.h263.decoder" type="video/3gpp" update="true">
-            <Limit name="measured-frame-rate-176x144" range="600-600" />
+            <Limit name="measured-frame-rate-176x144" range="2300-2400" />
             <Limit name="measured-frame-rate-352x288" range="600-600" />
         </MediaCodec>
         <MediaCodec name="c2.rk.m4v.decoder" type="video/mp4v-es" update="true">
-            <Limit name="measured-frame-rate-176x144" range="600-830" />
+            <Limit name="measured-frame-rate-176x144" range="2900-3100" />
         </MediaCodec>
         <MediaCodec name="c2.rk.hevc.decoder" type="video/hevc" update="true">
             <Limit name="measured-frame-rate-352x288" range="670-690" />
@@ -138,9 +138,9 @@
             <Limit name="measured-frame-rate-3840x2160" range="360-420" />
         </MediaCodec>
         <MediaCodec name="c2.rk.vp9.decoder" type="video/x-vnd.on2.vp9" update="true">
-            <Limit name="measured-frame-rate-320x180" range="500-500" />
-            <Limit name="measured-frame-rate-640x360" range="387-387" />
-            <Limit name="measured-frame-rate-1280x720" range="310-315" />
+            <Limit name="measured-frame-rate-320x180" range="2100-2400" />
+            <Limit name="measured-frame-rate-640x360" range="850-870" />
+            <Limit name="measured-frame-rate-1280x720" range="760-800" />
             <Limit name="measured-frame-rate-1920x1080" range="250-300" />
             <Limit name="measured-frame-rate-3840x2160" range="170-180" />
         </MediaCodec>
