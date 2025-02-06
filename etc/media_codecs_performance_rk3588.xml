@@ -117,7 +117,7 @@
             <Limit name="measured-frame-rate-3840x2160" range="30-30" />
         </MediaCodec>
         <MediaCodec name="c2.rk.vp8.decoder" type="video/x-vnd.on2.vp8" update="true">
-            <Limit name="measured-frame-rate-320x180" range="500-500" />
+            <Limit name="measured-frame-rate-320x180" range="1500-1600" />
             <Limit name="measured-frame-rate-640x360" range="387-387" />
             <Limit name="measured-frame-rate-1280x720" range="112-112" />
             <Limit name="measured-frame-rate-1920x1080" range="77-77" />
