@@ -39,5 +39,12 @@ endif
 
 ifeq ($(BOARD_ENABLE_AIPQ_PROJECTOR_PRODUCT),true)
     PRODUCT_PACKAGES += \
-        libsculptor
+        libsculptor \
+        libsculptor.vendor \
+        librga \
+        libvdpp \
+        librkswpq \
+        librknnrt \
+        librknnrt.vendor \
+        libOpenCL-system
 endif
