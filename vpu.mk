@@ -44,7 +44,7 @@ ifeq ($(BOARD_ENABLE_AIPQ_PROJECTOR_PRODUCT),true)
         librga \
         libvdpp \
         librkswpq \
-        librknnrt \
+        librknnrt:system \
         librknnrt.vendor \
         libOpenCL-system
 endif
