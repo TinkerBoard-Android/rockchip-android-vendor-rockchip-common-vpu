@@ -36,7 +36,7 @@
             <Limit name="block-size" value="16x16" />
             <Limit name="block-count" range="1-32768" /> <!-- max 4096x2160 -->
             <Limit name="blocks-per-second" range="1-1966080" />
-            <Limit name="frame-rate" range="1-60" />
+            <Limit name="frame-rate" range="1-300" />
             <Limit name="bitrate" range="1-20000000" />
             <Feature name="adaptive-playback" />
             <Limit name="concurrent-instances" max="32" />
